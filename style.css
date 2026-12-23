@@ -138,7 +138,7 @@ h1{font-size:clamp(28px,min(7.6vw,5.4svh),38px);padding-top:26px;line-height:1.5
 .onsen figure,.dining figure{min-height:0;aspect-ratio:5/4}.onsen>div,.dining>div{padding-inline:var(--pad)}.dining figure{order:-1}
 .roomlist{grid-template-columns:1fr;gap:64px}.roomlist article{max-width:520px}}
 @media(max-width:600px){
-body{font-size:16px}.logo span{display:none}h1{font-size:clamp(28px,8.8vw,38px)}
+body{font-size:16px}h1{font-size:clamp(28px,8.8vw,38px)}
 .day ol{grid-template-columns:1fr 1fr}.day li,.day li:first-child{min-height:210px;padding:20px 16px 20px 18px}
 .cal,.steps,.pick,.two,.who{grid-template-columns:minmax(0,1fr)}.month+.month{display:none}.month{padding-inline:8px}.key span{margin:0}
 footer{grid-template-columns:1fr}footer .btn{justify-self:start}}
