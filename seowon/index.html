@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서원산업개발(주) | 광주 내화·흡음·단열 뿜칠, 방수 시공</title>
+<meta name="description" content="불에 약한 철골을 보호하고, 울림과 열 손실을 줄이는 뿜칠 전문 시공사 서원산업개발(주)입니다. 광주·전남 현장 방문 상담.">
+<meta property="og:title" content="서원산업개발(주) | 멀리 보며 함께하는 기업">
+<meta property="og:description" content="광주 내화·흡음·단열 뿜칠, 방수 시공">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#15181b;--steel:#2a2f34;--line:#4a5158;--edge:#7a828a;
+  --wood:#b8733a;--light:#ffc98a;--text:#ede8e1;--soft:#b9b8b5;
+  --ribs:repeating-linear-gradient(90deg,#111417 0 3px,#1b1f23 3px 9px,#24292e 9px 11px,#1a1e22 11px 22px);
+  --plank:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='600'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .004' numOctaves='4' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .07 0 0 0 0 .02 1.5 0 0 0 -.45'/%3E%3C/filter%3E%3Crect width='300' height='600' filter='url(%23w)'/%3E%3C/svg%3E");
+  --display:"Gothic A1","Malgun Gothic",sans-serif;
+  --side:clamp(20px,5vw,72px);--gap:clamp(72px,9vw,128px);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--wall)}
+body{background:var(--wall);color:var(--text);font:400 17px/1.8 "Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+img{display:block;width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--light);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:-.035em;line-height:1.25}
+h2{font-size:clamp(32px,3.6vw,52px)}
+h2 span,h1 span{display:block}
+.small{font-weight:500;font-size:16px;color:var(--light);margin-bottom:14px}
+.wrap{max-width:1240px;margin:auto}
+.sec{padding:var(--gap) var(--side)}
+#fields,.step{scroll-margin-top:36px}
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.head>p{color:var(--soft)}
+.link{display:inline-block;padding:8px 0 6px;color:var(--light);font-weight:700;border-bottom:1px solid var(--wood)}
+.link:hover{border-color:var(--light)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;font-weight:700;white-space:nowrap;border:1px solid transparent;transition:background-color .2s,border-color .2s,color .2s}
+.btn-wood{background:var(--wood);color:#160d06}
+.btn-wood:hover{background:var(--light)}
+.btn-line{border-color:var(--edge);background:var(--wall)}
+.btn-line:hover{border-color:var(--light);color:var(--light)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* 상단 메뉴 */
+.top{position:fixed;inset:0 0 auto;z-index:10;transition:background-color .25s}
+.top.solid,.top.open{background:#111417}
+.top-in{display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--side)}
+.brand{font:900 24px/1 var(--display);padding:12px 0;text-shadow:0 0 8px #000}
+.top nav{display:flex;align-items:center;gap:28px;font-weight:500;font-size:16px}
+.top nav a:not(.btn){padding:10px 0;border-bottom:2px solid transparent;text-shadow:0 1px 6px #000}
+.top nav a:not(.btn):hover{border-color:var(--light);color:var(--light)}
+.top .btn{min-height:44px;padding:0 18px}
+.menu{display:none;min-width:48px;min-height:48px;font-weight:700;text-shadow:0 0 8px #000}
+
+/* 메인 배너 */
+.living{position:relative;background:var(--ribs);display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:100svh;overflow:hidden}
+.intro{grid-column:1;grid-row:1;align-self:center;padding:110px 24px 70px var(--side);position:relative;z-index:2}
+.intro h1{font-size:clamp(38px,4.5vw,76px)}
+.intro .lead{margin:24px 0 34px;max-width:25em}
+.photo{grid-column:2;grid-row:1;position:relative;height:100svh;min-height:620px;aspect-ratio:864/1152;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%);mask-image:linear-gradient(90deg,transparent,#000 16%)}
+.photo::after{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(rgba(17,20,23,.85),transparent)}
+.photo img{height:100%;object-fit:cover;animation:lit 2.6s ease-out both}
+/* 메인 사진 설명 */
+.site-note{position:absolute;right:var(--side);bottom:20px;z-index:2;font-size:15px;font-weight:500;line-height:1.4;padding:6px 12px;background:#15181b;border-left:4px solid var(--wood)}
+/* 왼쪽 창에서 들어오는 햇빛 */
+.sun{position:absolute;left:8%;top:60%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,226,170,.6) 0,rgba(255,196,120,.22) 28%,transparent 62%);mix-blend-mode:screen;opacity:.35;animation:sun 2.6s ease-out both}
+@keyframes lit{0%,8%{filter:brightness(.22)}100%{filter:none}}
+@keyframes sun{0%,8%{opacity:0;transform:translate(-75%,-50%) scale(.5)}60%{opacity:.8}100%{opacity:.35;transform:translate(-50%,-50%)}}
+.ledge{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='22'%3E%3Cfilter id='w' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .22' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .07 0 0 0 0 .02 1.5 0 0 0 -.45'/%3E%3C/filter%3E%3Crect width='900' height='22' filter='url(%23w)'/%3E%3C/svg%3E"),linear-gradient(#c98147,#8a5126);border-bottom:16px solid var(--steel);box-sizing:content-box}
+
+/* 회사소개 */
+.hearth{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,104px);align-items:center}
+.panel{position:relative;aspect-ratio:4/5;filter:drop-shadow(0 22px 26px rgba(0,0,0,.55))}
+.panel-frame,.panel-wood{position:absolute;clip-path:polygon(0 15%,50% 0,100% 15%,100% 100%,0 100%)}
+.panel-frame{inset:0;background:var(--plank),#74401c}
+.panel-wood{inset:14px;background:repeating-linear-gradient(90deg,rgba(30,12,2,.75) 0 2px,transparent 2px 12.5%),var(--plank),linear-gradient(100deg,#a9652f,#c98549 45%,#a5622d)}
+.sign{position:absolute;inset:12% 0 0;display:grid;place-content:center;text-align:center;font:900 clamp(96px,13vw,184px)/.95 var(--display);color:#111315;text-shadow:0 1px 0 #4b4f53,5px 9px 9px rgba(35,14,2,.6)}
+.hearth .desc{margin:24px 0 32px;max-width:30em}
+.rules{border-top:1px solid var(--line)}
+.rules li{display:grid;grid-template-columns:5em minmax(0,1fr);gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rules h3{font-size:24px}
+.rules p{color:var(--soft)}
+.ceo{display:flex;align-items:center;gap:16px;margin-top:28px;font-weight:700}
+.ceo img{width:76px;height:76px;object-fit:cover}
+
+/* 시공분야 */
+.fields{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:48px 28px}
+.fields li{grid-column:span 2;display:flex;flex-direction:column;align-items:flex-start}
+.fields li:nth-child(-n+2){grid-column:span 3}
+.fields img{aspect-ratio:532/299;object-fit:cover;border-bottom:8px solid var(--wood)}
+.fields h3{font-size:26px;margin-top:20px}
+.fields .meta{color:var(--light);font-size:16px;margin:4px 0 8px}
+.fields .txt{color:var(--soft);margin-bottom:12px;max-width:32em}
+.fields .link{margin-top:auto}
+
+/* 시공과정 */
+.process{background:var(--ribs)}
+.steps-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,88px);align-items:start}
+.rail{position:sticky;top:104px;background:var(--steel);border-top:8px solid var(--wood);padding:28px}
+.rail .now{font-size:16px;color:var(--soft)}
+.rail .num{font:900 84px/1.1 var(--display);letter-spacing:-.04em}
+.rail .name{font-weight:700;font-size:20px;margin-bottom:20px}
+.rail li a{display:flex;gap:16px;padding:9px 0;border-top:1px solid var(--line);color:var(--soft)}
+.rail li a:hover,.rail li a.on{color:var(--light)}
+.rail li a.on{font-weight:700}
+.step{padding:0 0 56px;margin-bottom:56px;border-bottom:1px solid var(--line)}
+.step:last-child{margin:0;padding:0;border:0}
+.step .tag{font-weight:700;color:var(--light);margin-bottom:10px}
+.step h3{font-size:clamp(26px,2.5vw,36px);margin-bottom:16px}
+.step h3 span{display:block}
+.step p{max-width:36em}
+.step figure{margin-top:28px;max-width:640px}
+.step figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+
+/* 약속 */
+.kit{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line)}
+.kit li{padding:26px 20px;border-left:1px solid var(--line)}
+.kit li:first-child{border-left:0}
+.kit svg{width:34px;height:34px;fill:none;stroke:var(--light);stroke-width:1.6;stroke-linecap:square;margin-bottom:18px}
+.kit h3{font-size:20px}
+.kit p{font-size:16px;color:var(--soft);line-height:1.6;margin-top:6px}
+.vows{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px;margin-top:48px}
+.vows h3{font-size:24px;margin-bottom:8px}
+.vows p{color:var(--soft)}
+
+/* 견적 문의 */
+.contact{background:var(--ribs)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:start}
+.contact .desc{margin:22px 0 30px}
+.info{margin-top:40px}
+.info div{padding:16px 0;border-top:1px solid var(--line)}
+.info dt{font-size:15px;color:var(--soft)}
+.info .tel{font:900 clamp(28px,3vw,40px)/1.3 var(--display);white-space:nowrap}
+.telrow{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.copy{min-height:44px;padding:0 14px;border:1px solid var(--edge);font-size:15px}
+.copy:hover{border-color:var(--light);color:var(--light)}
+.form{background:var(--steel);border-top:8px solid var(--wood);padding:clamp(22px,3vw,36px)}
+.form h3{font-size:26px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 16px}
+.wide{grid-column:1/-1}
+.form label span{display:block;font-size:15px;font-weight:500;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;min-height:50px;padding:10px 12px;font:inherit;font-size:16px;color:var(--text);background:var(--wall);border:1px solid var(--edge);border-radius:0;color-scheme:dark;resize:vertical}
+.form .btn{width:100%;margin-top:22px}
+.status{margin-top:14px;font-weight:500}
+.status:empty{display:none}
+.status.err{color:#ffab9b}
+.qr{margin-top:16px;text-align:center}
+.qr canvas{max-width:100%;image-rendering:pixelated}
+#preview{margin-top:14px}
+.hint{margin-top:14px;font-size:15px;color:var(--soft);line-height:1.65}
+
+.foot{padding:52px var(--side)}
+.foot-in{display:grid;grid-template-columns:4fr 8fr;gap:32px}
+.foot .name{font:900 26px/1.3 var(--display)}
+.foot p,.foot dd,.foot dt{font-size:16px}
+.foot dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
+.foot dt,.foot .slogan{color:var(--soft)}
+.end{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft)}
+.bar{display:none}
+
+@media (max-width:1000px){
+  .kit{grid-template-columns:1fr 1fr;border-bottom:0}
+  .kit li{border-left:0;border-bottom:1px solid var(--line)}
+  .kit li:nth-child(even){border-left:1px solid var(--line)}
+  .kit li:last-child{grid-column:1/-1}
+  .fields li,.fields li:nth-child(-n+2){grid-column:span 3}
+}
+@media (max-width:820px){
+  .menu{display:block}
+  .top nav{display:none}
+  .top.open nav{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 20px 20px;position:absolute;inset:100% 0 auto;background:#111417}
+  .top.open nav a:not(.btn){padding:13px 0;border-bottom:1px solid var(--line)}
+  .top nav .btn{margin-top:18px}
+  .top-in{height:62px}
+  .living{display:block;min-height:0}
+  .photo{width:100%;height:auto;min-height:0;-webkit-mask-image:linear-gradient(#000 48%,rgba(0,0,0,.3) 76%,transparent);mask-image:linear-gradient(#000 48%,rgba(0,0,0,.3) 76%,transparent)}
+  .intro{padding:0 20px 28px;margin-top:-128px}
+  .site-note{position:static;margin:0 20px 40px;padding:2px 12px;background:none}
+  .intro .small{text-shadow:0 0 6px #111417,0 1px 3px #111417}
+  .intro h1{font-size:clamp(32px,9.8vw,64px)}
+  .intro .lead{margin:16px 0 24px}
+  .head,.hearth,.steps-grid,.contact-grid,.vows,.foot-in{grid-template-columns:minmax(0,1fr)}
+  .panel{width:min(100%,360px)}
+  .sign{font-size:min(34vw,140px)}
+  .rail{display:none}
+  .bar{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:1fr 2fr;background:var(--wall)}
+  .bar .btn{border-color:transparent}
+  .foot{padding-bottom:96px}
+}
+@media (max-width:560px){
+  .fields{display:block}.fields li+li{margin-top:44px}
+  .actions .btn{flex:1;padding:0 14px}
+  .rules li,.foot dl{grid-template-columns:1fr}
+}
+@media (max-width:400px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img,.sun{animation:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#home">서원</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav id="nav" aria-label="주요 메뉴">
+      <a href="#about">회사소개</a><a href="#fields">시공분야</a><a href="#process">시공과정</a>
+      <a class="btn btn-wood" href="#contact">견적 문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="living" id="home">
+    <div class="photo">
+      <!-- 사진을 바꾸면 sun 줄은 새 사진의 빛 방향에 맞추거나 지우세요 -->
+      <img src="images/main-site.webp" width="864" height="1152" alt="천장과 보에 뿜칠을 마친 대형 건축 현장에 햇빛이 드는 모습">
+      <i class="sun"></i>
+    </div>
+    <div class="intro">
+      <p class="small">서원산업개발(주) 내화/흡음/단열 전문시공</p>
+      <h1><span>멀리 보며</span><span>함께하는 기업</span></h1>
+      <p class="lead">불에 약한 철골을 보호하고, 울림과 열 손실을 줄이는 뿜칠 전문 시공사입니다.</p>
+      <div class="actions">
+        <a class="btn btn-wood" href="#contact">견적 문의하기</a>
+        <a class="btn btn-line" href="#fields">시공분야 보기</a>
+      </div>
+    </div>
+    <p class="site-note">서원산업개발(주) 뿜칠 시공 현장</p>
+  </section>
+  <div class="ledge" aria-hidden="true"></div>
+
+  <section class="sec" id="about">
+    <div class="wrap hearth">
+      <div class="panel" role="img" aria-label="원목 벽에 걸린 검은 철제 서원 글자">
+        <div class="panel-frame"></div><div class="panel-wood"></div>
+        <div class="sign" aria-hidden="true"><span>서</span><span>원</span></div>
+      </div>
+      <div>
+        <p class="small">서원이 일하는 방식</p>
+        <h2><span>보이지 않는 곳까지</span><span>꼼꼼함으로 채워 갑니다.</span></h2>
+        <p class="desc">마감 뒤에 가려지는 곳일수록 더 정직하게. 서원은 세 가지 원칙을 지킵니다.</p>
+        <ul class="rules">
+          <li><h3>안전</h3><p>현장 안전수칙을 지키고, 기준에 맞는 자재와 두께로 시공합니다.</p></li>
+          <li><h3>정밀</h3><p>표면 처리부터 도포량 관리까지 공정마다 하나씩 확인합니다.</p></li>
+          <li><h3>책임</h3><p>시공을 마친 뒤에도 검수와 사후 관리까지 끝까지 챙깁니다.</p></li>
+        </ul>
+        <div class="ceo"><img src="images/ceo.jpg" width="300" height="300" alt=""><p>서원산업개발(주) 대표 오태선</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="fields" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>서원이 시공하는 분야</h2><p>상담 <span data-c="hours">평일 09:00 – 18:00</span></p></div>
+      <ul class="fields">
+        <li><img loading="lazy" src="images/fireproof.jpg" width="532" height="299" alt="내화뿜칠 표면에 측정 도구를 대고 있는 모습">
+          <h3>내화뿜칠</h3><p class="meta">철골 구조물 · 주차장 · 공장</p>
+          <p class="txt">화재가 났을 때 철골이 열로 급격히 약해지지 않도록 보호하는 내화 피복 시공입니다.</p>
+          <a class="link" href="#contact" data-field="내화뿜칠">내화뿜칠 문의하기</a></li>
+        <li><img loading="lazy" src="images/paint.jpg" width="532" height="299" alt="고소작업차에서 공장 철골에 내화페인트를 시공하는 모습">
+          <h3>내화페인트</h3><p class="meta">노출 철골 · 기둥 · 보</p>
+          <p class="txt">얇은 도막으로 내화 성능을 내서, 구조미를 살려야 하는 공간에 잘 맞습니다.</p>
+          <a class="link" href="#contact" data-field="내화페인트">내화페인트 문의하기</a></li>
+        <li><img loading="lazy" src="images/acoustic.jpg" width="532" height="299" alt="흡음뿜칠로 마감한 예배당 천장">
+          <h3>흡음뿜칠</h3><p class="meta">천장 · 벽체 · 기계실</p>
+          <p class="txt">실내의 울림을 줄여 말소리가 또렷한 공간을 만듭니다. 흡음보드도 설치합니다.</p>
+          <a class="link" href="#contact" data-field="흡음뿜칠">흡음뿜칠 문의하기</a></li>
+        <li><img loading="lazy" src="images/insulation.jpg" width="532" height="299" alt="우레탄 단열뿜칠을 마친 건물 천장">
+          <h3>단열뿜칠</h3><p class="meta">천장 · 벽체 · 지붕 안쪽</p>
+          <p class="txt">틈새까지 우레탄을 뿜어 열이 빠져나가는 것을 줄입니다.</p>
+          <a class="link" href="#contact" data-field="단열뿜칠">단열뿜칠 문의하기</a></li>
+        <li><img loading="lazy" src="images/waterproof.jpg" width="532" height="299" alt="초록색 우레탄 방수를 마친 옥상">
+          <h3>방수</h3><p class="meta">옥상 우레탄 · 우레아</p>
+          <p class="txt">옥상 바닥에 이음매 없는 방수층을 만들어 빗물이 스며들지 않게 합니다.</p>
+          <a class="link" href="#contact" data-field="방수">방수 문의하기</a></li>
+      </ul>
+    </div>
+  </section>
+  <div class="ledge" aria-hidden="true"></div>
+
+  <section class="sec process" id="process">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="small">서원의 시공 과정</p><h2><span>현장 조사부터 검수까지,</span><span>네 단계로 시공합니다.</span></h2></div>
+        <p>한 단계도 건너뛰지 않는 서원의 시공 순서를 소개합니다.</p>
+      </div>
+      <div class="steps-grid">
+        <aside class="rail" aria-label="시공 과정 목차">
+          <p class="now">지금 보고 계신 공정</p>
+          <p class="num" id="railNum">01</p><p class="name" id="railName">현장조사</p>
+          <ol>
+            <li><a class="on" href="#step1"><span>01</span>현장조사</a></li>
+            <li><a href="#step2"><span>02</span>표면처리</a></li>
+            <li><a href="#step3"><span>03</span>시공</a></li>
+            <li><a href="#step4"><span>04</span>검수</a></li>
+          </ol>
+        </aside>
+        <div>
+          <article class="step" id="step1" data-num="01" data-name="현장조사">
+            <p class="tag">STEP 01 현장조사</p>
+            <h3><span>현장을 먼저 보고,</span><span>정확하게 계획합니다.</span></h3>
+            <p>담당자가 현장을 직접 찾아 구조와 면적, 공정 일정을 확인합니다. 설계 기준에 맞는 자재와 시공 방법을 정해 투명한 견적을 드립니다.</p>
+            <!-- 현장 실측 사진이 생기면 STEP 02의 figure 줄을 복사해 넣으세요 -->
+          </article>
+          <article class="step" id="step2" data-num="02" data-name="표면처리">
+            <p class="tag">STEP 02 표면처리</p>
+            <h3><span>단단한 마감은</span><span>깨끗한 바탕에서 시작됩니다.</span></h3>
+            <p>녹, 먼지, 기름때를 제거하고 보양 작업으로 주변을 보호합니다. 바탕이 좋아야 부착력이 오래갑니다.</p>
+            <figure><img loading="lazy" src="images/step2.jpg" width="532" height="299" alt="크레인을 비닐로 감싼 공장 내부와 천장"><figcaption>크레인을 비닐로 보양한 공장 흡음뿜칠 현장</figcaption></figure>
+          </article>
+          <article class="step" id="step3" data-num="03" data-name="시공">
+            <p class="tag">STEP 03 시공</p>
+            <h3><span>정해진 두께 그대로,</span><span>고르게 뿜칠합니다.</span></h3>
+            <p>숙련된 기술자가 설계 두께와 도포량을 지켜 시공합니다. 공정마다 두께를 측정하고 기록으로 남깁니다.</p>
+            <figure><img loading="lazy" src="images/step3.jpg" width="532" height="299" alt="작업자가 옥상 바닥에 초록색 우레아를 뿌리는 모습"><figcaption>옥상 우레아 방수 시공 모습</figcaption></figure>
+          </article>
+          <article class="step" id="step4" data-num="04" data-name="검수">
+            <p class="tag">STEP 04 검수</p>
+            <h3><span>마지막 점검까지 마치고</span><span>현장을 넘겨 드립니다.</span></h3>
+            <p>두께와 부착 상태를 최종 확인하고 주변을 깨끗이 정리합니다. 준공 서류와 사후 관리 안내까지 함께 챙겨 드립니다.</p>
+            <figure><img loading="lazy" src="images/step4.jpg" width="532" height="299" alt="흰색 뿜칠로 고르게 마감된 주차장 천장과 보"><figcaption>주차장 천장 뿜칠 마감면</figcaption></figure>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="promise">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="small">맡겨 주신 현장의 약속</p><h2><span>믿고 맡기실 수 있도록</span><span>준비해 둔 것들</span></h2></div>
+        <p>견적부터 준공까지, 현장에서 꼭 필요한 것들을 갖추고 있습니다.</p>
+      </div>
+      <ul class="kit">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>무료 현장 방문</h3><p>광주·전남 지역 상담</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM8 11h8M8 15h8M8 7h4"/></svg><h3>맞춤 견적</h3><p>면적·공법별 상세 견적</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h10v4H3zM6 12v8h4v-8M13 10h3M18 6l3-2M18 10h3M18 14l3 2"/></svg><h3>전문 장비</h3><p>뿜칠 전용 장비 보유</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18v3H3zM5 17v-3a7 7 0 0 1 14 0v3M10 7V4h4v3M10 7v5M14 7v5"/></svg><h3>숙련 기술진</h3><p>경력 시공 인력</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"/></svg><h3>사후 관리</h3><p>시공 후 점검 지원</p></li>
+      </ul>
+      <div class="vows">
+        <div><h3>공정별 시공 기록 관리</h3><p>표면처리, 시공, 두께 측정, 검수 단계를 사진과 기록으로 남겨 투명하게 공유합니다.</p></div>
+        <div><h3>직접 시공으로 빠른 대응</h3><p>중간 단계 없이 직접 상담하고 시공해서 일정 조율과 현장 대응이 빠릅니다.</p></div>
+      </div>
+    </div>
+  </section>
+  <div class="ledge" aria-hidden="true"></div>
+
+  <section class="sec contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="small">견적 및 문의</p>
+        <h2><span>안전한 현장을</span><span>함께 준비하겠습니다.</span></h2>
+        <p class="desc">현장 위치, 면적, 시공 분야를 남겨 주시면 담당자가 확인 후 연락드립니다.</p>
+        <div class="actions">
+          <a class="btn btn-wood" data-href="tel" href="tel:01056078398">전화 문의</a>
+          <a class="btn btn-line" data-href="sms" href="sms:01056078398">문자 문의</a>
+          <a class="btn btn-line" data-href="map" href="https://map.naver.com/" target="_blank" rel="noopener">길찾기</a>
+        </div>
+        <dl class="info">
+          <div><dt>대표 연락처</dt><dd class="telrow"><a class="tel" data-href="tel" data-c="phone" href="tel:01056078398">010-5607-8398</a><button class="copy" type="button" id="copy">번호 복사</button></dd></div>
+          <div><dt>문의 가능 시간</dt><dd data-c="hours">평일 09:00 – 18:00</dd></div>
+          <div><dt>오시는 길</dt><dd data-c="address">광주광역시 서구 풍암2로 36번길 107-1301</dd></div>
+        </dl>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>견적 문의 작성</h3>
+        <div class="grid">
+          <label><span>시공 분야</span><select id="field"><option>내화뿜칠</option><option>내화페인트</option><option>흡음뿜칠</option><option>단열뿜칠</option><option>방수</option></select></label>
+          <label><span>시공 면적</span><select id="area"><option>미정</option><option>100㎡ 미만</option><option>100㎡ 이상 500㎡ 미만</option><option>500㎡ 이상</option></select></label>
+          <label class="wide"><span>현장 위치</span><input id="site" maxlength="60" placeholder="예: 광주 서구 풍암동"></label>
+          <label><span>방문 희망일 (선택)</span><input type="date" id="visit"></label>
+          <label><span>시공 희망일 (선택)</span><input type="date" id="work"></label>
+          <label class="wide"><span>성함 / 업체명</span><input id="name" maxlength="30" autocomplete="name"></label>
+          <label class="wide"><span>요청 사항 (선택, 100자까지)</span><textarea id="memo" rows="3" maxlength="100"></textarea></label>
+        </div>
+        <button class="btn btn-wood" type="submit">견적 문자 만들기</button>
+        <p class="status" id="status" role="status"></p>
+        <figure class="qr" id="qr" hidden><canvas id="qrCanvas" role="img" aria-label="견적 문의 문자를 여는 QR 코드"></canvas></figure>
+        <textarea id="preview" rows="8" readonly hidden aria-label="작성된 문의 내용"></textarea>
+        <p class="hint">문자를 보내셔도 바로 접수되지는 않습니다. 담당자가 내용을 확인한 뒤 연락드립니다.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div><p class="name">서원</p><p class="slogan">멀리 보며 함께하는 기업</p></div>
+      <dl>
+        <div><dt>연락처</dt><dd><a data-href="tel" data-c="phone" href="tel:01056078398">010-5607-8398</a></dd></div>
+        <div><dt>상담 안내</dt><dd>현장 방문 상담 가능 (광주·전남)</dd></div>
+        <div><dt>위치</dt><dd data-c="address">광주광역시 서구 풍암2로 36번길 107-1301</dd></div>
+        <div><dt>문의 가능 시간</dt><dd data-c="hours">평일 09:00 – 18:00</dd></div>
+        <!-- 사업자등록번호, 건설업 등록 사항은 이 자리에 같은 형식으로 추가하세요 -->
+      </dl>
+    </div>
+    <div class="end"><p>© 2026 서원산업개발(주). All rights reserved.</p><a class="link" href="#home">맨 위로</a></div>
+  </div>
+</footer>
+<div class="bar"><a class="btn btn-line" data-href="tel" href="tel:01056078398">전화</a><a class="btn btn-wood" href="#contact">견적 문의</a></div>
+
+<script>
+/* qrcode-generator 1.4.4, Copyright (c) 2009 Kazuhiko Arase, MIT License */
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1})},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}(function(){return qrcode});
+</script>
+<script>
+/* 연락처, 주소, 문의 시간은 여기만 바꾸면 전체에 반영됩니다 */
+const CONFIG = {
+  phone: "010-5607-8398",
+  address: "광주광역시 서구 풍암2로 36번길 107-1301",
+  mapSearch: "광주광역시 서구 풍암2로 36번길", // 길찾기 검색용 (동·호수 제외)
+  hours: "평일 09:00 – 18:00"
+};
+const $ = id => document.getElementById(id);
+const digits = CONFIG.phone.replace(/\D/g, "");
+const hrefs = { tel: "tel:" + digits, sms: "sms:" + digits, map: "https://map.naver.com/p/search/" + encodeURIComponent(CONFIG.mapSearch) };
+document.querySelectorAll("[data-c]").forEach(e => { e.textContent = CONFIG[e.dataset.c]; });
+document.querySelectorAll("[data-href]").forEach(e => { e.href = hrefs[e.dataset.href]; });
+
+/* 상단 메뉴 */
+const top_ = $("top"), menu = document.querySelector(".menu");
+const setMenu = open => { top_.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "닫기" : "메뉴"; };
+menu.addEventListener("click", () => setMenu(!top_.classList.contains("open")));
+$("nav").addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+const onScroll = () => top_.classList.toggle("solid", scrollY > 40);
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+/* 지금 보고 있는 공정 표시 */
+const steps = [...document.querySelectorAll(".step")];
+const watch = new IntersectionObserver(list => list.forEach(x => {
+  if (!x.isIntersecting) return;
+  $("railNum").textContent = x.target.dataset.num;
+  $("railName").textContent = x.target.dataset.name;
+  document.querySelectorAll(".rail a").forEach(a => a.classList.toggle("on", a.hash === "#" + x.target.id));
+}), { rootMargin: "-35% 0px -64% 0px" });
+steps.forEach(s => watch.observe(s));
+
+/* 견적 문의 문자 만들기 */
+const today = (() => { const d = new Date(); return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, "0"), String(d.getDate()).padStart(2, "0")].join("-"); })();
+$("visit").min = $("work").min = today;
+$("visit").addEventListener("change", () => { $("work").min = $("visit").value || today; });
+const reset = () => { $("qr").hidden = $("preview").hidden = true; $("status").textContent = ""; };
+$("form").addEventListener("input", reset);
+document.querySelectorAll("[data-field]").forEach(a => a.addEventListener("click", () => { $("field").value = a.dataset.field; reset(); }));
+
+function drawQr(message) {
+  try {
+    qrcode.stringToBytes = qrcode.stringToBytesFuncs["UTF-8"];
+    const qr = qrcode(0, "L"); qr.addData("SMSTO:" + digits + ":" + message); qr.make();
+    const n = qr.getModuleCount(), m = 4, cell = Math.max(4, Math.floor(320 / (n + m * 2)));
+    const c = $("qrCanvas"), g = c.getContext("2d");
+    c.width = c.height = (n + m * 2) * cell;
+    g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.fillStyle = "#000";
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (qr.isDark(y, x)) g.fillRect((x + m) * cell, (y + m) * cell, cell, cell);
+    $("qr").hidden = false; return true;
+  } catch (e) { return false; }
+}
+$("form").addEventListener("submit", async e => {
+  e.preventDefault(); reset();
+  const v = id => $(id).value.trim(), status = $("status");
+  const fail = (text, id) => { status.textContent = text; status.classList.add("err"); $(id).focus(); };
+  if (!v("site")) return fail("현장 위치를 적어 주세요.", "site");
+  if (v("visit") && v("visit") < today) return fail("방문 희망일을 오늘 이후로 골라 주세요.", "visit");
+  if (v("work") && v("work") < (v("visit") || today)) return fail(v("visit") ? "시공 희망일을 방문 희망일 이후로 골라 주세요." : "시공 희망일을 오늘 이후로 골라 주세요.", "work");
+  if (!v("name")) return fail("성함이나 업체명을 적어 주세요.", "name");
+  status.classList.remove("err");
+  const message = ["[서원산업개발(주) 견적 문의]", "시공 분야: " + v("field"), "시공 면적: " + v("area"), "현장 위치: " + v("site"),
+    v("visit") && "방문 희망일: " + v("visit"), v("work") && "시공 희망일: " + v("work"), "성함/업체명: " + v("name"), v("memo") && "요청 사항: " + v("memo")].filter(Boolean).join("\n");
+  $("preview").value = message; $("preview").hidden = false;
+  if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)) {
+    status.textContent = "문자 앱이 열리면 전송을 눌러 주세요. 열리지 않으면 아래 내용을 " + CONFIG.phone + "로 보내 주세요.";
+    location.href = "sms:" + digits + "?&body=" + encodeURIComponent(message);
+    return;
+  }
+  status.textContent = drawQr(message)
+    ? "휴대폰 카메라로 QR 코드를 찍으면 " + CONFIG.phone + "로 보낼 문자가 열립니다. 전송까지 눌러 주세요."
+    : "아래 내용을 복사해 휴대폰에서 " + CONFIG.phone + "로 보내 주세요.";
+});
+$("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(CONFIG.phone); $("copy").textContent = "복사됨"; }
+  catch (e) { $("copy").textContent = "복사하지 못했습니다"; }
+  setTimeout(() => { $("copy").textContent = "번호 복사"; }, 2400);
+});
+</script>
+</body>
+</html>
