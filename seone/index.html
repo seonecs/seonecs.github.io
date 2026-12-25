@@ -77,7 +77,10 @@ h2 span,h1 span{display:block}
 .panel-frame{inset:0;background:var(--plank),#74401c}
 .panel-wood{inset:14px;background:repeating-linear-gradient(90deg,rgba(30,12,2,.75) 0 2px,transparent 2px 12.5%),var(--plank),linear-gradient(100deg,#a9652f,#c98549 45%,#a5622d)}
 .sign{position:absolute;inset:12% 0 0;display:grid;place-content:center;text-align:center;font:900 clamp(96px,13vw,184px)/.95 var(--display);color:#111315;text-shadow:0 1px 0 #4b4f53,5px 9px 9px rgba(35,14,2,.6)}
-.hearth .desc{margin:24px 0 32px;max-width:30em}
+.hello{font-size:clamp(28px,3.2vw,46px)}
+.greet{margin-top:28px;max-width:34em}
+.greet p+p{margin-top:18px}
+.way{margin-top:var(--gap)}
 .rules{border-top:1px solid var(--line)}
 .rules li{display:grid;grid-template-columns:5em minmax(0,1fr);gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .rules h3{font-size:24px}
@@ -263,16 +266,29 @@ h2 span,h1 span{display:block}
         <div class="sign" aria-hidden="true"><span>서</span><span>원</span></div>
       </div>
       <div>
-        <p class="small">서원이 일하는 방식</p>
-        <h2><span>보이지 않는 곳까지</span><span>꼼꼼함으로 채워 갑니다.</span></h2>
-        <p class="desc">마감 뒤에 가려지는 곳일수록 더 정직하게. 서원은 세 가지 원칙을 지킵니다.</p>
-        <ul class="rules">
-          <li><h3>안전</h3><p>현장 안전수칙을 지키고, 기준에 맞는 자재와 두께로 시공합니다.</p></li>
-          <li><h3>정밀</h3><p>보양 작업부터 도포량 관리까지 공정마다 하나씩 확인합니다.</p></li>
-          <li><h3>책임</h3><p>시공을 마친 뒤에도 검수와 사후 관리까지 끝까지 챙깁니다.</p></li>
-        </ul>
-        <div class="ceo"><img src="images/ceo.jpg" width="300" height="300" alt=""><p>서원산업개발(주) 대표 오태선</p></div>
+        <p class="small">대표 인사말</p>
+        <h2 class="hello"><span>안녕하십니까,</span><span>서원산업개발(주)</span><span>대표 오태선입니다.</span></h2>
+        <div class="greet">
+          <p>저희 서원산업개발을 찾아주셔서 진심으로 감사드립니다.</p>
+          <p>저희는 작은 일 하나에도 감사하는 마음으로 오랜 경험과 축적된 노하우, 기술을 바탕으로 늘 성실하게 한 걸음씩 걸어왔습니다.</p>
+          <p>그동안 쌓아온 다양한 시공 경험을 통해 고객님의 마음을 먼저 생각하며, 기대에 부응하는 결과로 보답드리고자 노력하고 있습니다.</p>
+          <p>좋은 품질은 물론, 좋은 인연까지 이어갈 수 있도록 항상 책임감과 진심을 담아 최선을 다하겠습니다.</p>
+          <p>앞으로도 믿고 맡길 수 있는 든든한 파트너가 되겠습니다. 감사합니다.</p>
+        </div>
+        <div class="ceo"><img src="images/ceo-2.jpg" width="400" height="400" alt=""><p>서원산업개발(주) 대표 오태선</p></div>
       </div>
+    </div>
+    <div class="wrap way">
+      <div class="head">
+        <div><p class="small">서원이 일하는 방식</p>
+        <h2><span>보이지 않는 곳까지</span><span>꼼꼼함으로 채워 갑니다.</span></h2></div>
+        <p>마감 뒤에 가려지는 곳일수록 더 정직하게. 서원은 세 가지 원칙을 지킵니다.</p>
+      </div>
+      <ul class="rules">
+        <li><h3>안전</h3><p>현장 안전수칙을 지키고, 기준에 맞는 자재와 두께로 시공합니다.</p></li>
+        <li><h3>정밀</h3><p>보양 작업부터 도포량 관리까지 공정마다 하나씩 확인합니다.</p></li>
+        <li><h3>책임</h3><p>시공을 마친 뒤에도 검수와 사후 관리까지 끝까지 챙깁니다.</p></li>
+      </ul>
     </div>
   </section>
 
