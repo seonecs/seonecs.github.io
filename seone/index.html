@@ -67,10 +67,7 @@ h2 span,h1 span{display:block}
 .photo img{height:100%;object-fit:cover;animation:lit 2.6s ease-out both}
 /* 메인 사진 설명 */
 .site-note{position:absolute;right:var(--side);bottom:20px;z-index:2;font-size:15px;font-weight:500;line-height:1.4;padding:6px 12px;background:#15181b;border-left:4px solid var(--wood)}
-/* 왼쪽 창에서 들어오는 햇빛 */
-.sun{position:absolute;left:8%;top:60%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,226,170,.6) 0,rgba(255,196,120,.22) 28%,transparent 62%);mix-blend-mode:screen;opacity:.35;animation:sun 2.6s ease-out both}
 @keyframes lit{0%,8%{filter:brightness(.22)}100%{filter:none}}
-@keyframes sun{0%,8%{opacity:0;transform:translate(-75%,-50%) scale(.5)}60%{opacity:.8}100%{opacity:.35;transform:translate(-50%,-50%)}}
 .ledge{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='22'%3E%3Cfilter id='w' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .22' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .07 0 0 0 0 .02 1.5 0 0 0 -.45'/%3E%3C/filter%3E%3Crect width='900' height='22' filter='url(%23w)'/%3E%3C/svg%3E"),linear-gradient(#c98147,#8a5126);border-bottom:16px solid var(--steel);box-sizing:content-box}
 
 /* 회사소개 */
@@ -226,7 +223,7 @@ h2 span,h1 span{display:block}
   .rules li,.foot dl{grid-template-columns:1fr}
 }
 @media (max-width:400px){.grid{grid-template-columns:minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img,.sun{animation:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{animation:none}}
 </style>
 </head>
 <body>
@@ -244,9 +241,7 @@ h2 span,h1 span{display:block}
 <main>
   <section class="living" id="home">
     <div class="photo">
-      <!-- 사진을 바꾸면 sun 줄은 새 사진의 빛 방향에 맞추거나 지우세요 -->
-      <img src="images/main-site.webp" width="864" height="1152" alt="천장과 보에 뿜칠을 마친 대형 건축 현장에 햇빛이 드는 모습">
-      <i class="sun"></i>
+      <img src="images/main-real.webp" width="720" height="960" alt="천장과 철골 보에 뿜칠을 마친 대형 건축 현장">
     </div>
     <div class="intro">
       <p class="small">서원산업개발(주) 내화/흡음/단열 전문시공</p>
