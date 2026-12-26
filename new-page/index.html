@@ -25,7 +25,7 @@ header p{margin:0;font-size:15px}
 #msg{position:fixed;z-index:3;inset:auto 20px 45%;text-align:center;text-shadow:0 1px 8px #0a2145}
 </style>
 <canvas id="c" tabindex="0" aria-label="3D 크리스마스 마을. 드래그하거나 방향키로 회전하고, 휠이나 더하기 빼기 키로 확대합니다."></canvas>
-<header><h1>Happy New Year</h1><p id="info">드래그로 회전, 휠이나 두 손가락으로 확대</p></header>
+<header><h1>Happy New Year</h1></header>
 <p id="msg" role="status">마을을 준비하고 있어요…</p>
 <style>
 footer{position:fixed;z-index:2;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;pointer-events:none}
@@ -659,7 +659,7 @@ $('ride').onclick=()=>{if(follow){stopRide();return}
 $('auto').onclick=()=>{auto=!auto;idle=9;$('auto').setAttribute('aria-pressed',auto)};
 if(still)$('auto').setAttribute('aria-pressed',false);
 let frozen=still;                                                        // 동작 줄이기 설정이면 완성된 마을을 정지 상태로
-$('info').textContent=`집 ${nHouse}채, 나무 ${nTree}그루. 드래그로 회전, 휠이나 두 손가락으로 확대`;msg.remove();
+msg.remove();
 let last=0,running=true;
 function loop(now){if(!running)return;requestAnimationFrame(loop);const raw=(now-last)/1000||0;last=now;const dt=Math.min(.05,raw);
   if(frozen&&!auto){const s=SL;camera(dt);step(0);SL=s}else step(dt);
