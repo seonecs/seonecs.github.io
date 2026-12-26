@@ -18,7 +18,7 @@ jobs:
               b = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader'])
               pg = b.new_page(viewport={'width': 1200, 'height': 630})
               pg.goto('https://seonecs.github.io/3d-village/', wait_until='load')
-              pg.wait_for_timeout(16000)
+              pg.wait_for_timeout(150000)
               pg.evaluate("document.querySelectorAll('button').forEach(e => e.style.display = 'none')")
               pg.wait_for_timeout(600)
               pg.screenshot(path='3d-village/og.jpg', type='jpeg', quality=88)
